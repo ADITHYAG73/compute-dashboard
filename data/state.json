@@ -10,7 +10,7 @@
     "2026-12": 0.9549673078581691
   },
   "kaggle": {
-    "as_of": "2026-12-07T00:07:53.466754+00:00",
+    "as_of": "2026-12-07T08:53:21.576261+00:00",
     "basis": "[sourced] Kaggle weekly quota; not physical GPU-hours",
     "refresh_at": "2026-12-12T00:00:00",
     "remaining_hours": 30.0,
@@ -1352,11 +1352,11 @@
       "status": "not configured"
     },
     "kaggle": {
-      "as_of": "2026-12-07T00:07:53.466754+00:00",
+      "as_of": "2026-12-07T08:53:21.576261+00:00",
       "status": "ok"
     },
     "runpod": {
-      "as_of": "2026-12-07T00:07:53.466754+00:00",
+      "as_of": "2026-12-07T08:53:21.576261+00:00",
       "basis": "[sourced] REST v2; lifecycle hours are [inference]",
       "status": "ok"
     }
