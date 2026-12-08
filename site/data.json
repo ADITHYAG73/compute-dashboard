@@ -12,6 +12,10 @@
       {
         "hours": 2.429,
         "label": "unknown"
+      },
+      {
+        "hours": 1.366,
+        "label": "RTX 4090"
       }
     ],
     "project": [
@@ -24,7 +28,7 @@
         "label": "gemma4"
       },
       {
-        "hours": 0.032,
+        "hours": 1.398,
         "label": "unknown"
       }
     ],
@@ -48,6 +52,10 @@
       {
         "hours": 2.397,
         "label": "EUR-IS-4"
+      },
+      {
+        "hours": 1.366,
+        "label": "US-IL-1"
       },
       {
         "hours": 0.032,
@@ -134,9 +142,9 @@
       "value": 1.0
     }
   },
-  "generated_at": "2026-12-08T08:08:34.869291+00:00",
+  "generated_at": "2026-12-08T20:49:35.745376+00:00",
   "kaggle": {
-    "as_of": "2026-12-08T08:08:34.869291+00:00",
+    "as_of": "2026-12-08T20:49:35.745376+00:00",
     "basis": "[sourced] Kaggle weekly quota; not physical GPU-hours",
     "refresh_at": "2026-12-12T00:00:00",
     "remaining_hours": 30.0,
@@ -226,11 +234,11 @@
     },
     {
       "basis": "lifecycle estimate",
-      "gpu": "A100 SXM 80GB",
-      "hours": 0.807,
-      "project": "gemma",
+      "gpu": "RTX 4090",
+      "hours": 1.366,
+      "project": "unknown",
       "provider": "runpod",
-      "region": "US-MD-1"
+      "region": "US-IL-1"
     }
   ],
   "mode": "live collection",
@@ -265,7 +273,7 @@
     },
     {
       "month": "2026-12",
-      "usd": 1.5899
+      "usd": 2.8408
     }
   ],
   "schema_version": 1,
@@ -274,22 +282,22 @@
       "status": "not configured"
     },
     "kaggle": {
-      "as_of": "2026-12-08T08:08:34.869291+00:00",
+      "as_of": "2026-12-08T20:49:35.745376+00:00",
       "status": "ok"
     },
     "runpod": {
-      "as_of": "2026-12-08T08:08:34.869291+00:00",
+      "as_of": "2026-12-08T20:49:35.745376+00:00",
       "basis": "[sourced] REST v2; lifecycle hours are [inference]",
       "status": "ok"
     }
   },
   "totals": {
     "carbon_covered_gpu_hours": 60.075,
-    "gpu_hours_estimate": 105.222,
+    "gpu_hours_estimate": 106.587,
     "kgco2e_estimate": 2.2637,
     "resources_without_hours": 74,
     "running": 0,
-    "runpod_pods_observed": 85,
-    "spend_usd_known": 246.27
+    "runpod_pods_observed": 86,
+    "spend_usd_known": 247.52
   }
 }
