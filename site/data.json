@@ -134,9 +134,9 @@
       "value": 1.0
     }
   },
-  "generated_at": "2026-12-07T22:45:45.410524+00:00",
+  "generated_at": "2026-12-08T08:08:34.869291+00:00",
   "kaggle": {
-    "as_of": "2026-12-07T22:45:45.410524+00:00",
+    "as_of": "2026-12-08T08:08:34.869291+00:00",
     "basis": "[sourced] Kaggle weekly quota; not physical GPU-hours",
     "refresh_at": "2026-12-12T00:00:00",
     "remaining_hours": 30.0,
@@ -265,7 +265,7 @@
     },
     {
       "month": "2026-12",
-      "usd": 1.5317
+      "usd": 1.5899
     }
   ],
   "schema_version": 1,
@@ -274,11 +274,11 @@
       "status": "not configured"
     },
     "kaggle": {
-      "as_of": "2026-12-07T22:45:45.410524+00:00",
+      "as_of": "2026-12-08T08:08:34.869291+00:00",
       "status": "ok"
     },
     "runpod": {
-      "as_of": "2026-12-07T22:45:45.410524+00:00",
+      "as_of": "2026-12-08T08:08:34.869291+00:00",
       "basis": "[sourced] REST v2; lifecycle hours are [inference]",
       "status": "ok"
     }
@@ -290,6 +290,6 @@
     "resources_without_hours": 74,
     "running": 0,
     "runpod_pods_observed": 85,
-    "spend_usd_known": 246.21
+    "spend_usd_known": 246.27
   }
 }
