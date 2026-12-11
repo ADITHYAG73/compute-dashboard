@@ -142,14 +142,14 @@
       "value": 1.0
     }
   },
-  "generated_at": "2026-12-10T09:27:48.587708+00:00",
+  "generated_at": "2026-12-11T02:52:18.355880+00:00",
   "kaggle": {
-    "as_of": "2026-12-10T09:27:48.587708+00:00",
+    "as_of": "2026-12-11T02:52:18.355880+00:00",
     "basis": "[sourced] Kaggle weekly quota; not physical GPU-hours",
     "refresh_at": "2026-12-12T00:00:00",
-    "remaining_hours": 25.529736111111113,
+    "remaining_hours": 20.245985833333332,
     "total_hours": 30.0,
-    "used_hours": 4.470263888888889
+    "used_hours": 9.754014166666668
   },
   "limitations": [
     "Spend covers RunPod only; AWS billing is not collected.",
@@ -273,7 +273,7 @@
     },
     {
       "month": "2026-12",
-      "usd": 3.9785
+      "usd": 4.3178
     }
   ],
   "schema_version": 1,
@@ -282,11 +282,11 @@
       "status": "not configured"
     },
     "kaggle": {
-      "as_of": "2026-12-10T09:27:48.587708+00:00",
+      "as_of": "2026-12-11T02:52:18.355880+00:00",
       "status": "ok"
     },
     "runpod": {
-      "as_of": "2026-12-10T09:27:48.587708+00:00",
+      "as_of": "2026-12-11T02:52:18.355880+00:00",
       "basis": "[sourced] REST v2; lifecycle hours are [inference]",
       "status": "ok"
     }
@@ -295,9 +295,9 @@
     "carbon_covered_gpu_hours": 60.075,
     "gpu_hours_estimate": 106.587,
     "kgco2e_estimate": 2.2637,
-    "resources_without_hours": 75,
+    "resources_without_hours": 76,
     "running": 0,
-    "runpod_pods_observed": 87,
-    "spend_usd_known": 248.66
+    "runpod_pods_observed": 88,
+    "spend_usd_known": 249.0
   }
 }

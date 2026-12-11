@@ -7,15 +7,15 @@
     "2026-09": 37.546506674654665,
     "2026-10": 153.71472107694717,
     "2026-11": 35.47968385598506,
-    "2026-12": 3.9784674604743486
+    "2026-12": 4.3177630421560025
   },
   "kaggle": {
-    "as_of": "2026-12-10T09:27:48.587708+00:00",
+    "as_of": "2026-12-11T02:52:18.355880+00:00",
     "basis": "[sourced] Kaggle weekly quota; not physical GPU-hours",
     "refresh_at": "2026-12-12T00:00:00",
-    "remaining_hours": 25.529736111111113,
+    "remaining_hours": 20.245985833333332,
     "total_hours": 30.0,
-    "used_hours": 4.470263888888889
+    "used_hours": 9.754014166666668
   },
   "resources": {
     "046344449cda7089a9fb989d": {
@@ -566,6 +566,10 @@
         {
           "action": "stop",
           "at": "2026-12-08T17:49:09Z"
+        },
+        {
+          "action": "stop",
+          "at": "2026-12-10T17:51:07Z"
         }
       ],
       "gpu": "RTX 4090",
@@ -973,6 +977,21 @@
       "project": "unknown",
       "provider": "runpod",
       "region": "EU-SE-1",
+      "running": false
+    },
+    "ade40a7642c72455f9e0129d": {
+      "events": [
+        {
+          "action": "start",
+          "at": "2026-12-10T19:15:39Z"
+        },
+        {
+          "action": "stop",
+          "at": "2026-12-10T19:31:15Z"
+        }
+      ],
+      "gpu_spend": 0.2314252135111019,
+      "provider": "runpod",
       "running": false
     },
     "ae0ccc589552f523fe3ef74d": {
@@ -1386,11 +1405,11 @@
       "status": "not configured"
     },
     "kaggle": {
-      "as_of": "2026-12-10T09:27:48.587708+00:00",
+      "as_of": "2026-12-11T02:52:18.355880+00:00",
       "status": "ok"
     },
     "runpod": {
-      "as_of": "2026-12-10T09:27:48.587708+00:00",
+      "as_of": "2026-12-11T02:52:18.355880+00:00",
       "basis": "[sourced] REST v2; lifecycle hours are [inference]",
       "status": "ok"
     }
