@@ -7,15 +7,15 @@
     "2026-09": 37.546506674654665,
     "2026-10": 153.71472107694717,
     "2026-11": 35.47968385598506,
-    "2026-12": 6.639394338693819
+    "2026-12": 11.480208537759609
   },
   "kaggle": {
-    "as_of": "2026-12-14T06:45:28.712391+00:00",
+    "as_of": "2026-12-15T03:30:12.023824+00:00",
     "basis": "[sourced] Kaggle weekly quota; not physical GPU-hours",
     "refresh_at": "2026-12-19T00:00:00",
-    "remaining_hours": 30.0,
+    "remaining_hours": 29.635241666666666,
     "total_hours": 30.0,
-    "used_hours": 0.0
+    "used_hours": 0.36475833333333335
   },
   "resources": {
     "046344449cda7089a9fb989d": {
@@ -1190,6 +1190,21 @@
       "region": "US-MO-2",
       "running": false
     },
+    "c35ddc8e4899b3b8503421b4": {
+      "events": [
+        {
+          "action": "start",
+          "at": "2026-12-14T09:37:52Z"
+        },
+        {
+          "action": "stop",
+          "at": "2026-12-14T12:42:11Z"
+        }
+      ],
+      "gpu_spend": 2.7339647905901074,
+      "provider": "runpod",
+      "running": false
+    },
     "c4a7fdedab15b90c355bd77e": {
       "events": [
         {
@@ -1354,6 +1369,21 @@
       "provider": "runpod",
       "running": false
     },
+    "e7ca002927a55736dc342b2e": {
+      "events": [
+        {
+          "action": "start",
+          "at": "2026-12-14T13:37:44Z"
+        },
+        {
+          "action": "stop",
+          "at": "2026-12-14T15:56:09Z"
+        }
+      ],
+      "gpu_spend": 2.0531457103788853,
+      "provider": "runpod",
+      "running": false
+    },
     "e820d25a9dd782e3dbe75035": {
       "events": [
         {
@@ -1420,11 +1450,11 @@
       "status": "not configured"
     },
     "kaggle": {
-      "as_of": "2026-12-14T06:45:28.712391+00:00",
+      "as_of": "2026-12-15T03:30:12.023824+00:00",
       "status": "ok"
     },
     "runpod": {
-      "as_of": "2026-12-14T06:45:28.712391+00:00",
+      "as_of": "2026-12-15T03:30:12.023824+00:00",
       "basis": "[sourced] REST v2; lifecycle hours are [inference]",
       "status": "ok"
     }
