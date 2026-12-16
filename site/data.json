@@ -142,14 +142,14 @@
       "value": 1.0
     }
   },
-  "generated_at": "2026-12-16T11:41:32.962522+00:00",
+  "generated_at": "2026-12-16T20:59:25.300977+00:00",
   "kaggle": {
-    "as_of": "2026-12-16T11:41:32.962522+00:00",
+    "as_of": "2026-12-16T20:59:25.300977+00:00",
     "basis": "[sourced] Kaggle weekly quota; not physical GPU-hours",
     "refresh_at": "2026-12-19T00:00:00",
-    "remaining_hours": 22.754604722222222,
+    "remaining_hours": 22.473385555555556,
     "total_hours": 30.0,
-    "used_hours": 7.245395277777777
+    "used_hours": 7.526614444444445
   },
   "limitations": [
     "Spend covers RunPod only; AWS billing is not collected.",
@@ -282,11 +282,11 @@
       "status": "not configured"
     },
     "kaggle": {
-      "as_of": "2026-12-16T11:41:32.962522+00:00",
+      "as_of": "2026-12-16T20:59:25.300977+00:00",
       "status": "ok"
     },
     "runpod": {
-      "as_of": "2026-12-16T11:41:32.962522+00:00",
+      "as_of": "2026-12-16T20:59:25.300977+00:00",
       "basis": "[sourced] REST v2; lifecycle hours are [inference]",
       "status": "ok"
     }
